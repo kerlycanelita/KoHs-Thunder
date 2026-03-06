@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "com.zymekoh.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ChatMessageMixin",
+		"ScoreboardMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

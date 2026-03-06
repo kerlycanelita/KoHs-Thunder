@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "kohs-thunder",
+	"version": "${version}",
+	"name": "KoHs Thunder",
+	"description": "Client-side packet and tick smoothing focused on legit gameplay responsiveness.",
+	"authors": [
+		"Zymekoh"
+	],
+	"contact": {
+		"homepage": "https://github.com/kerlycanelita",
+		"sources": "https://github.com/kerlycanelita"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/kohs-thunder/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.zymekoh.KoHsThunder"
+		],
+		"client": [
+			"com.zymekoh.KoHsThunderClient",
+			"com.zymekoh.kohsnettps.KoHsNetTPSClient"
+		],
+		"modmenu": [
+			"com.zymekoh.kohsnettps.modmenu.KoHsNetTPSModMenu"
+		]
+	},
+	"mixins": [
+		"kohs-thunder.mixins.json",
+		{
+			"config": "kohs-thunder.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
